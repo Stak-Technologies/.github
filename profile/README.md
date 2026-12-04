@@ -18,5 +18,6 @@ Stak handles a builder's project money: invoices are processed automatically, bu
 | Project | What it is |
 | --- | --- |
 | [machine-load](https://github.com/Stak-Technologies/machine-load) | A session-first view of your Mac's load inside Claude Code: see which AI session, project and Docker container is using your machine. Unofficial and unsupported; macOS only. |
+| [cleanup-dashboard](https://github.com/Stak-Technologies/cleanup-dashboard) | A `/cleanup` pane inside Claude Code: see your git worktrees, plan folders, branches and tmux sessions, and delete what is proven safe to delete. Unofficial and unsupported; macOS only. |
 
 Our product code is private. The projects above are the ones we share.
